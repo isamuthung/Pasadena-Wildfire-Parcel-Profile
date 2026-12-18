@@ -1,0 +1,3 @@
+data/** -diff linguist-generated=true
+site.json -diff linguist-generated=true
+report.json -diff linguist-generated=true

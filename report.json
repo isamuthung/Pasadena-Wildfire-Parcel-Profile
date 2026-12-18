@@ -1,0 +1,2513 @@
+{
+  "contract_version": "0.6.0",
+  "plugin_id": "wildfire-parcel-profile",
+  "plugin_version": "1.2.2",
+  "run_id": "run_84e6d2a69f93",
+  "started_at": "2026-12-18T03:51:04Z",
+  "finished_at": "2026-12-18T03:57:06Z",
+  "context": {
+    "project_name": "Pasadena Wildfire Parcel Profile",
+    "study_area_name": "Pasadena",
+    "run_label": "City of Pasadena"
+  },
+  "inputs_used": {
+    "parcels": [
+      {
+        "name": "City of Pasadena parcels (TaxRateCity = PASADENA; excl. AIN 5729006025)",
+        "platform_layer_id": "e23047b3-3846-4736-9d84-6ec477c3a456",
+        "catalog_source_id": "e5e418a7-56ac-421c-a85c-e68722b45007",
+        "feature_count": 40182,
+        "citation": {
+          "title": "Los Angeles County Parcels",
+          "publisher": "LA County",
+          "year": "2025",
+          "url": "https://data.lacounty.gov/documents/4d67b154ae614d219c58535659128e71/about",
+          "accessed": "2026-10-26"
+        }
+      }
+    ],
+    "buildings": [
+      {
+        "name": "Microsoft Buildings \u00b7 Pasadena + 500 m \u00b7 100%",
+        "platform_layer_id": "4db65f15-ce00-45fd-baaa-7b82c3e5ad1e",
+        "catalog_source_id": null,
+        "feature_count": 62786,
+        "citation": {
+          "title": "Global ML Building Footprints",
+          "publisher": "Microsoft",
+          "year": "2026",
+          "version": "2026-08-13",
+          "url": "https://github.com/microsoft/GlobalMLBuildingFootprints"
+        }
+      }
+    ],
+    "layers": [
+      {
+        "name": "Annual NLCD Land Cover 2025 (Los Angeles County clip)",
+        "platform_layer_id": "c1a93794-cb46-411b-b018-edfa230d4d49",
+        "catalog_source_id": "7ceb80aa-bf4e-4ad6-a772-5b63e5b86283",
+        "feature_count": null,
+        "citation": {
+          "title": "Annual NLCD Land Cover 2025 (Los Angeles County clip)",
+          "publisher": "MRLC",
+          "year": "2025",
+          "url": "https://www.mrlc.gov/data",
+          "accessed": "2026-11-16"
+        }
+      },
+      {
+        "name": "LA County Fire Stations (LMS) clipped to 61165e6c",
+        "platform_layer_id": "a44d3d54-1177-44f8-b293-c26213f371e0",
+        "catalog_source_id": null,
+        "feature_count": 35,
+        "citation": {
+          "title": "LA County Fire Stations (LMS)",
+          "publisher": "County of Los Angeles (eGIS, Location Management System)",
+          "url": "https://egis-lacounty.hub.arcgis.com/",
+          "accessed": "2026-12-18"
+        }
+      },
+      {
+        "name": "California Fire Perimeters",
+        "platform_layer_id": "77c7bb78-2942-40f5-bb0e-5e88460a15b3",
+        "catalog_source_id": "d5398065-b4fd-47b1-92b3-588aba62c960",
+        "feature_count": 28,
+        "citation": {
+          "title": "California Fire Perimeters",
+          "publisher": "CAL FIRE FRAP",
+          "year": "2026",
+          "version": "Firep25_1",
+          "url": "https://www.fire.ca.gov/what-we-do/fire-resource-assessment-program/fire-perimeters",
+          "accessed": "2026-10-22"
+        }
+      },
+      {
+        "name": "California Local Fire Districts",
+        "platform_layer_id": "f9473818-c59d-4f11-884d-0b250099202c",
+        "catalog_source_id": "117a080f-72b8-420c-b133-1e50f6c83991",
+        "feature_count": 8,
+        "citation": {
+          "title": "California Local Fire Districts",
+          "publisher": "Cal OES",
+          "url": "https://gis-calema.opendata.arcgis.com/datasets/california-local-fire-districts",
+          "accessed": "2026-10-22"
+        }
+      },
+      {
+        "name": "California Wildfire & Landscape Resilience Interagency Treatments 2026",
+        "platform_layer_id": "986e03a7-24fd-42db-8ff0-8472460308d0",
+        "catalog_source_id": "54037a03-38fa-4fd3-99cf-6490345a93dc",
+        "feature_count": 70,
+        "citation": {
+          "title": "California Wildfire & Landscape Resilience Interagency Treatments 2026",
+          "accessed": "2026-10-22"
+        }
+      },
+      {
+        "name": "LANDFIRE 2025 FBFM40 (LA County)",
+        "platform_layer_id": "fe5e84c3-b31d-46e6-afef-f538bb21e317",
+        "catalog_source_id": "37c5383f-1b3b-4569-ac2b-6db1a2c53da1",
+        "feature_count": null,
+        "citation": {
+          "title": "LANDFIRE 2025 FBFM40 (LA County)",
+          "publisher": "LANDFIRE",
+          "year": "2025",
+          "version": "LF 2025",
+          "url": "https://www.landfire.gov/data/FullExtentDownloads",
+          "accessed": "2026-11-20"
+        }
+      },
+      {
+        "name": "Local Responsibility Area Fire Hazard Severity Zones",
+        "platform_layer_id": "5e7163c9-82a8-4cc2-8e79-6a87b73e5959",
+        "catalog_source_id": "6149592a-d362-4290-8093-8e7ba5a73e76",
+        "feature_count": 5,
+        "citation": {
+          "title": "Local Responsibility Area Fire Hazard Severity Zones",
+          "publisher": "CAL FIRE / OSFM",
+          "year": "2025",
+          "version": "FHSZLRA25_1",
+          "url": "https://osfm.fire.ca.gov/what-we-do/community-wildfire-preparedness-and-mitigation/fire-hazard-severity-zones",
+          "accessed": "2026-10-22"
+        }
+      },
+      {
+        "name": "NLCD Tree Canopy Cover 2025 (Los Angeles County clip)",
+        "platform_layer_id": "3cc99200-156a-4334-8bfd-204782b0a840",
+        "catalog_source_id": "0be1631b-53ac-4f28-8408-335fa28ed4e9",
+        "feature_count": null,
+        "citation": {
+          "title": "NLCD Tree Canopy Cover 2025 (Los Angeles County clip)",
+          "publisher": "MRLC",
+          "year": "2025",
+          "url": "https://www.mrlc.gov/data",
+          "accessed": "2026-11-16"
+        }
+      },
+      {
+        "name": "SILVIS Wildland-Urban Interface",
+        "platform_layer_id": "5334c152-5105-45c0-86bb-30310ec77f4d",
+        "catalog_source_id": "51c26bab-c658-4252-bfde-3d060f0a5dcb",
+        "feature_count": 1972,
+        "citation": {
+          "title": "SILVIS Wildland-Urban Interface",
+          "publisher": "University of Wisconsin SILVIS Lab",
+          "year": "2020",
+          "url": "https://doi.org/10.2737/RDS-2015-0012-4",
+          "accessed": "2026-10-22"
+        }
+      },
+      {
+        "name": "State Responsibility Area Fire Hazard Severity Zones",
+        "platform_layer_id": "111e4b3f-959b-4231-840b-0896b9ebe03c",
+        "catalog_source_id": "9c9966a0-1e40-4ecd-90f8-9e1312c06dcf",
+        "feature_count": 2,
+        "citation": {
+          "title": "State Responsibility Area Fire Hazard Severity Zones",
+          "publisher": "CAL FIRE / OSFM",
+          "year": "2024",
+          "url": "https://osfm.fire.ca.gov/what-we-do/community-wildfire-preparedness-and-mitigation/fire-hazard-severity-zones",
+          "accessed": "2026-10-22"
+        }
+      },
+      {
+        "name": "TIGER/Line Roads (Los Angeles County) clipped to ad1993c9",
+        "platform_layer_id": "1e36ab39-411c-4124-bbba-27ec04fa0d25",
+        "catalog_source_id": null,
+        "feature_count": 2644,
+        "citation": {
+          "title": "TIGER/Line Roads (Los Angeles County)",
+          "publisher": "U.S. Census Bureau",
+          "year": "2026",
+          "url": "https://www.census.gov/cgi-bin/geo/shapefiles/index.php?year=2026&layergroup=Roads",
+          "accessed": "2026-11-16"
+        }
+      },
+      {
+        "name": "USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)",
+        "platform_layer_id": "561c2115-28ef-4327-a3c2-459dc28123ad",
+        "catalog_source_id": "68bd48f1-af06-406a-81a0-7e51e8d6293a",
+        "feature_count": null,
+        "citation": {
+          "title": "USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)",
+          "publisher": "USGS",
+          "version": "1/3 arc-second",
+          "url": "https://apps.nationalmap.gov/downloader/",
+          "accessed": "2026-11-16"
+        }
+      }
+    ]
+  },
+  "inputs_missing": [],
+  "parameters": {
+    "output_parcels": true,
+    "output_neighborhoods": true,
+    "summary_stats": [
+      "mean"
+    ],
+    "summary_percentiles": [
+      "mean"
+    ],
+    "min_parcels_per_unit": 10,
+    "study_area_name": "City of Pasadena",
+    "upwind_direction_deg": 45.0,
+    "analysis_epsg": 3310,
+    "canopy_base_scale": 0.1,
+    "canopy_density_scale": 0.01,
+    "min_building_m2": 11.0,
+    "shared_footprint_min_parcel_pct": 25.0,
+    "cluster_distance_m": 10.0,
+    "cluster_split_by_roads": true,
+    "cond_neighbor_edge_m": 9.1,
+    "cond_wildland_dist_m": 30.0,
+    "cond_canopy_pct": 50.0,
+    "cond_slope_deg": 20.0,
+    "cond_road_dist_m": 45.7,
+    "reference_date": "2026-12-18",
+    "percentiles": true,
+    "generate_site": true,
+    "site_public_mode": false,
+    "buildings_metrics": [
+      "on_parcel",
+      "main_area",
+      "nearest",
+      "count",
+      "footprint",
+      "built_pct",
+      "cluster"
+    ],
+    "buildings_radii_m": [
+      30,
+      50,
+      100
+    ],
+    "buildings_area_radii_m": [
+      50,
+      100
+    ],
+    "elevation_at_point": true,
+    "elevation_slope_radii_m": [
+      100
+    ],
+    "elevation_slope_stats": [
+      "mean",
+      "max"
+    ],
+    "elevation_tpi_radii_m": [
+      300
+    ],
+    "elevation_aspect_sw": true,
+    "elevation_extra_nodata": [],
+    "tree_canopy_at_point": false,
+    "tree_canopy_radii_m": [
+      30,
+      100
+    ],
+    "tree_canopy_stats": [
+      "mean"
+    ],
+    "tree_canopy_threshold": 50,
+    "tree_canopy_extra_nodata": [
+      254
+    ],
+    "canopy_base_at_point": false,
+    "canopy_base_radii_m": [
+      500
+    ],
+    "canopy_base_stats": [
+      "mean"
+    ],
+    "canopy_base_threshold": 2,
+    "canopy_base_extra_nodata": [],
+    "canopy_density_at_point": false,
+    "canopy_density_radii_m": [
+      500
+    ],
+    "canopy_density_stats": [
+      "mean"
+    ],
+    "canopy_density_threshold": 0.1,
+    "canopy_density_extra_nodata": [],
+    "burn_probability_at_point": true,
+    "burn_probability_radii_m": [],
+    "burn_probability_stats": [
+      "mean"
+    ],
+    "burn_probability_threshold": 0.01,
+    "burn_probability_extra_nodata": [],
+    "flame_length_at_point": true,
+    "flame_length_radii_m": [],
+    "flame_length_stats": [
+      "mean"
+    ],
+    "flame_length_threshold": 4,
+    "flame_length_extra_nodata": [],
+    "land_cover_classes": [
+      "wildland"
+    ],
+    "land_cover_radii_m": [
+      500
+    ],
+    "land_cover_distance": true,
+    "land_cover_upwind": false,
+    "land_cover_extra_nodata": [],
+    "fuel_model_classes": [
+      "burnable",
+      "shrub"
+    ],
+    "fuel_model_radii_m": [
+      500,
+      1000
+    ],
+    "fuel_model_distance": false,
+    "fuel_model_upwind": true,
+    "fuel_model_extra_nodata": [],
+    "fire_history_metrics": [
+      "years_since",
+      "count_since"
+    ],
+    "fire_history_radii_m": [
+      1000
+    ],
+    "fire_history_since_year": 1950,
+    "treatments_metrics": [
+      "years_since",
+      "area_ha"
+    ],
+    "treatments_radii_m": [
+      1000
+    ],
+    "treatments_since_year": 1950,
+    "ignitions_metrics": [
+      "density",
+      "years_since"
+    ],
+    "ignitions_radii_m": [
+      2000
+    ],
+    "stations_metrics": [
+      "distance"
+    ],
+    "stations_radii_m": [
+      5000
+    ],
+    "roads_metrics": [
+      "distance"
+    ],
+    "roads_radii_m": [
+      500
+    ]
+  },
+  "counts": {
+    "targets": 40182,
+    "scored": 40182,
+    "skipped": 0
+  },
+  "skip_reasons": {},
+  "warnings": [
+    {
+      "code": "LIMITATIONS",
+      "message": "Measured attributes only: no model, no scores, no recommendations. 30 m rasters cannot resolve the 5-ft home ignition zone, and footprint datasets can miss or merge structures. Attributes describe conditions; they do not predict which homes will be lost and do not replace inspection.",
+      "slot": null,
+      "count": null
+    },
+    {
+      "code": "COVERAGE",
+      "message": "Layer 1 (station): the layer covers only part of the parcels' extent; attributes are null where it has no data.",
+      "slot": "layers",
+      "count": null
+    },
+    {
+      "code": "COVERAGE",
+      "message": "Layer 2 (fire): the layer covers only part of the parcels' extent; attributes are null where it has no data.",
+      "slot": "layers",
+      "count": null
+    },
+    {
+      "code": "COVERAGE",
+      "message": "Layer 3 (fire_districts): the layer covers only part of the parcels' extent; attributes are null where it has no data.",
+      "slot": "layers",
+      "count": null
+    },
+    {
+      "code": "COVERAGE",
+      "message": "Layer 6 (lra): the layer covers only part of the parcels' extent; attributes are null where it has no data.",
+      "slot": "layers",
+      "count": null
+    },
+    {
+      "code": "COVERAGE",
+      "message": "Layer 9 (sra): the layer covers only part of the parcels' extent; attributes are null where it has no data.",
+      "slot": "layers",
+      "count": null
+    },
+    {
+      "code": "YEAR_UNKNOWN",
+      "message": "Field 'YearBuilt1' mapped to 'year_built' has 144 values of 0; they are treated as unknown.",
+      "slot": "parcels",
+      "count": 144
+    }
+  ],
+  "metrics": {
+    "analysis_points": {
+      "targets": 40182,
+      "structure_centroid": 27608,
+      "structure_overlap": 0,
+      "structure_shared": 10520,
+      "parcel_point": 2054,
+      "no_geometry": 0,
+      "parcel_point_reasons": {
+        "assigned_elsewhere": 0,
+        "partial_overlap": 698,
+        "small_footprints_only": 2,
+        "no_footprint": 1354
+      }
+    },
+    "layers": {
+      "lc": {
+        "name": "Annual NLCD Land Cover 2025 (Los Angeles County clip)",
+        "profile": "land_cover_nlcd",
+        "profile_label": "Land cover (NLCD)",
+        "index": 0,
+        "citation": {
+          "title": "Annual NLCD Land Cover 2025 (Los Angeles County clip)",
+          "publisher": "MRLC",
+          "year": "2025",
+          "url": "https://www.mrlc.gov/data",
+          "accessed": "2026-11-16"
+        },
+        "cell_m": 30.0
+      },
+      "station": {
+        "name": "LA County Fire Stations (LMS) clipped to 61165e6c",
+        "profile": "points",
+        "profile_label": "Points",
+        "index": 1,
+        "citation": {
+          "title": "LA County Fire Stations (LMS)",
+          "publisher": "County of Los Angeles (eGIS, Location Management System)",
+          "url": "https://egis-lacounty.hub.arcgis.com/",
+          "accessed": "2026-12-18"
+        }
+      },
+      "fire": {
+        "name": "California Fire Perimeters",
+        "profile": "dated_polygons",
+        "profile_label": "Dated polygons",
+        "index": 2,
+        "citation": {
+          "title": "California Fire Perimeters",
+          "publisher": "CAL FIRE FRAP",
+          "year": "2026",
+          "version": "Firep25_1",
+          "url": "https://www.fire.ca.gov/what-we-do/fire-resource-assessment-program/fire-perimeters",
+          "accessed": "2026-10-22"
+        }
+      },
+      "fire_districts": {
+        "name": "California Local Fire Districts",
+        "profile": "polygon_fields",
+        "profile_label": "Polygon attributes",
+        "index": 3,
+        "citation": {
+          "title": "California Local Fire Districts",
+          "publisher": "Cal OES",
+          "url": "https://gis-calema.opendata.arcgis.com/datasets/california-local-fire-districts",
+          "accessed": "2026-10-22"
+        }
+      },
+      "treat": {
+        "name": "California Wildfire & Landscape Resilience Interagency Treatments 2026",
+        "profile": "dated_polygons",
+        "profile_label": "Dated polygons",
+        "index": 4,
+        "citation": {
+          "title": "California Wildfire & Landscape Resilience Interagency Treatments 2026",
+          "accessed": "2026-10-22"
+        }
+      },
+      "fuel": {
+        "name": "LANDFIRE 2025 FBFM40 (LA County)",
+        "profile": "fuel_model_fbfm40",
+        "profile_label": "Fuel model (FBFM40)",
+        "index": 5,
+        "citation": {
+          "title": "LANDFIRE 2025 FBFM40 (LA County)",
+          "publisher": "LANDFIRE",
+          "year": "2025",
+          "version": "LF 2025",
+          "url": "https://www.landfire.gov/data/FullExtentDownloads",
+          "accessed": "2026-11-20"
+        },
+        "cell_m": 30.0
+      },
+      "lra": {
+        "name": "Local Responsibility Area Fire Hazard Severity Zones",
+        "profile": "hazard_classes",
+        "profile_label": "Hazard classes (polygons)",
+        "index": 6,
+        "citation": {
+          "title": "Local Responsibility Area Fire Hazard Severity Zones",
+          "publisher": "CAL FIRE / OSFM",
+          "year": "2025",
+          "version": "FHSZLRA25_1",
+          "url": "https://osfm.fire.ca.gov/what-we-do/community-wildfire-preparedness-and-mitigation/fire-hazard-severity-zones",
+          "accessed": "2026-10-22"
+        }
+      },
+      "canopy": {
+        "name": "NLCD Tree Canopy Cover 2025 (Los Angeles County clip)",
+        "profile": "tree_canopy",
+        "profile_label": "Tree canopy cover (%)",
+        "index": 7,
+        "citation": {
+          "title": "NLCD Tree Canopy Cover 2025 (Los Angeles County clip)",
+          "publisher": "MRLC",
+          "year": "2025",
+          "url": "https://www.mrlc.gov/data",
+          "accessed": "2026-11-16"
+        },
+        "cell_m": 30.0
+      },
+      "wui": {
+        "name": "SILVIS Wildland-Urban Interface",
+        "profile": "wui_classes",
+        "profile_label": "WUI classes (polygons)",
+        "index": 8,
+        "citation": {
+          "title": "SILVIS Wildland-Urban Interface",
+          "publisher": "University of Wisconsin SILVIS Lab",
+          "year": "2020",
+          "url": "https://doi.org/10.2737/RDS-2015-0012-4",
+          "accessed": "2026-10-22"
+        }
+      },
+      "sra": {
+        "name": "State Responsibility Area Fire Hazard Severity Zones",
+        "profile": "hazard_classes",
+        "profile_label": "Hazard classes (polygons)",
+        "index": 9,
+        "citation": {
+          "title": "State Responsibility Area Fire Hazard Severity Zones",
+          "publisher": "CAL FIRE / OSFM",
+          "year": "2024",
+          "url": "https://osfm.fire.ca.gov/what-we-do/community-wildfire-preparedness-and-mitigation/fire-hazard-severity-zones",
+          "accessed": "2026-10-22"
+        }
+      },
+      "roads": {
+        "name": "TIGER/Line Roads (Los Angeles County) clipped to ad1993c9",
+        "profile": "roads",
+        "profile_label": "Roads",
+        "index": 10,
+        "citation": {
+          "title": "TIGER/Line Roads (Los Angeles County)",
+          "publisher": "U.S. Census Bureau",
+          "year": "2026",
+          "url": "https://www.census.gov/cgi-bin/geo/shapefiles/index.php?year=2026&layergroup=Roads",
+          "accessed": "2026-11-16"
+        }
+      },
+      "elev": {
+        "name": "USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)",
+        "profile": "elevation",
+        "profile_label": "Elevation (DEM)",
+        "index": 11,
+        "citation": {
+          "title": "USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)",
+          "publisher": "USGS",
+          "version": "1/3 arc-second",
+          "url": "https://apps.nationalmap.gov/downloader/",
+          "accessed": "2026-11-16"
+        },
+        "cell_m": 10.238
+      }
+    },
+    "buildings": {
+      "structures": 62533,
+      "overlapping_structures": 910,
+      "overlap_groups": 448
+    },
+    "clusters": {
+      "clusters": 8545,
+      "structures": 62533,
+      "median": 2.0,
+      "p90": 22.0,
+      "max": 132,
+      "largest_share_pct": 0.21,
+      "singletons": 3769,
+      "distance_m": 10.0,
+      "split_by_roads": true,
+      "largest": [
+        {
+          "cluster_id": "c005618",
+          "structures": 132,
+          "footprint_m2": 21928.6,
+          "max_footprint_m2": 1036.5,
+          "bbox_km": [
+            0.106,
+            0.797
+          ],
+          "road_features_in_bbox": 2,
+          "road_segments_in_bbox": 3,
+          "connecting_pairs": 174,
+          "road_split_pairs_inside": 0,
+          "road_split_pairs_out": 0,
+          "bbox": [
+            -118.124477,
+            34.161754,
+            -118.123152,
+            34.168955
+          ]
+        },
+        {
+          "cluster_id": "c005713",
+          "structures": 111,
+          "footprint_m2": 19784.7,
+          "max_footprint_m2": 869.8,
+          "bbox_km": [
+            0.117,
+            0.774
+          ],
+          "road_features_in_bbox": 1,
+          "road_segments_in_bbox": 1,
+          "connecting_pairs": 129,
+          "road_split_pairs_inside": 0,
+          "road_split_pairs_out": 0,
+          "bbox": [
+            -118.123087,
+            34.161993,
+            -118.121646,
+            34.168991
+          ]
+        },
+        {
+          "cluster_id": "c004271",
+          "structures": 104,
+          "footprint_m2": 17592.2,
+          "max_footprint_m2": 1481.0,
+          "bbox_km": [
+            0.387,
+            0.137
+          ],
+          "road_features_in_bbox": 1,
+          "road_segments_in_bbox": 1,
+          "connecting_pairs": 180,
+          "road_split_pairs_inside": 0,
+          "road_split_pairs_out": 0,
+          "bbox": [
+            -118.141499,
+            34.16903,
+            -118.137269,
+            34.170337
+          ]
+        }
+      ]
+    },
+    "coverage_nulls": {
+      "lc": {
+        "profile": "land_cover_nlcd",
+        "points": 0,
+        "covered_pct": 100.0,
+        "masked_pixels": 0,
+        "masked_pct": 0.0,
+        "masked_by_value": {},
+        "masked_out_of_range": 0
+      },
+      "station": {
+        "profile": "points",
+        "points": 0,
+        "covered_pct": 100.0
+      },
+      "fire": {
+        "profile": "dated_polygons",
+        "points": 0,
+        "covered_pct": 100.0
+      },
+      "fire_districts": {
+        "profile": "polygon_fields",
+        "points": 271,
+        "covered_pct": 99.33
+      },
+      "treat": {
+        "profile": "dated_polygons",
+        "points": 0,
+        "covered_pct": 100.0
+      },
+      "fuel": {
+        "profile": "fuel_model_fbfm40",
+        "points": 0,
+        "covered_pct": 100.0,
+        "masked_pixels": 0,
+        "masked_pct": 0.0,
+        "masked_by_value": {},
+        "masked_out_of_range": 0
+      },
+      "lra": {
+        "profile": "hazard_classes",
+        "points": 33616,
+        "covered_pct": 16.34
+      },
+      "canopy": {
+        "profile": "tree_canopy",
+        "points": 0,
+        "covered_pct": 100.0,
+        "masked_pixels": 0,
+        "masked_pct": 0.0,
+        "masked_by_value": {
+          "254": 0
+        },
+        "masked_out_of_range": 0
+      },
+      "wui": {
+        "profile": "wui_classes",
+        "points": 1,
+        "covered_pct": 100.0
+      },
+      "sra": {
+        "profile": "hazard_classes",
+        "points": 40181,
+        "covered_pct": 0.0
+      },
+      "roads": {
+        "profile": "roads",
+        "points": 0,
+        "covered_pct": 100.0
+      },
+      "elev": {
+        "profile": "elevation",
+        "points": 0,
+        "covered_pct": 100.0,
+        "masked_pixels": 0,
+        "masked_pct": 0.0,
+        "masked_by_value": {},
+        "masked_out_of_range": 0
+      }
+    },
+    "conditions": {
+      "cond_pre2008": {
+        "label": "Built Before 2008",
+        "short": "Pre-2008",
+        "measure": "Built {value}",
+        "finding": "were built before 2008",
+        "guidance": "Chapter 7A sets ignition-resistant construction requirements for new buildings in fire hazard severity zones and wildland-urban interface areas.",
+        "guidance_short": "Chapter 7A: ignition-resistant construction for new buildings in fire hazard and WUI areas.",
+        "guidance_source": "California Building Standards Commission. California Building Code (Title 24, Part 2), Chapter 7A.",
+        "guidance_url": "",
+        "measure_zero": "",
+        "measure_adjacent": "",
+        "criterion": "Year built 2007 or earlier",
+        "source": "California Building Code Chapter 7A (WUI construction), new buildings from 2008",
+        "threshold": 2007,
+        "units": "year",
+        "parameter": null,
+        "reads": [
+          "year_built"
+        ],
+        "needs": "the parcels' Year Built field"
+      },
+      "cond_neighbor_30ft": {
+        "label": "Neighbor Within 30 ft",
+        "short": "Neighbor <30 ft",
+        "measure": "Nearest structure {value} away, edge to edge",
+        "finding": "have a neighboring structure within 30 ft",
+        "guidance": "PRC 4291 defensible space: Zone 1 (5\u201330 ft) covers vegetation and combustibles near structures.",
+        "guidance_short": "PRC 4291 Zone 1 (5\u201330 ft): vegetation and combustibles near structures.",
+        "guidance_source": "California Public Resources Code \u00a7 4291 (defensible space).",
+        "guidance_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=4291.",
+        "measure_zero": "",
+        "measure_adjacent": "",
+        "criterion": "Another structure within 30 ft (9.1 m), footprint edge to edge",
+        "source": "Defensible-space Zone 1 (5\u201330 ft), PRC 4291",
+        "threshold": 9.1,
+        "units": "m",
+        "parameter": "cond_neighbor_edge_m",
+        "reads": [
+          "bldg_nearest_edge_m"
+        ],
+        "needs": "Buildings"
+      },
+      "cond_very_high_fhsz": {
+        "label": "Very High FHSZ",
+        "short": "Very High FHSZ",
+        "measure": "Hazard class {value}",
+        "finding": "are in a Very High Fire Hazard Severity Zone",
+        "guidance": "Fire Hazard Severity Zones classify areas by fire hazard from fuels, terrain and weather; Very High is the highest class, and building and defensible-space requirements refer to these zones.",
+        "guidance_short": "Fire Hazard Severity Zones: classes from fuels, terrain and weather; Very High is the highest.",
+        "guidance_source": "California Government Code \u00a7\u00a7 51175\u201351189 and Public Resources Code \u00a7\u00a7 4201\u20134204 (Fire Hazard Severity Zones).",
+        "guidance_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=51175.",
+        "measure_zero": "",
+        "measure_adjacent": "",
+        "criterion": "In a Very High Fire Hazard Severity Zone",
+        "source": "CAL FIRE FHSZ",
+        "threshold": null,
+        "units": null,
+        "parameter": null,
+        "reads": [
+          "lra_class",
+          "sra_class"
+        ],
+        "needs": "a Hazard classes layer whose value map includes Very High"
+      },
+      "cond_wildland_100ft": {
+        "label": "Wildland Within 100 ft",
+        "short": "Wildland <100 ft",
+        "measure": "Wildland land cover {value} away",
+        "finding": "have wildland land cover within 100 ft",
+        "guidance": "PRC 4291 defensible space extends 100 ft from structures, covering vegetation in Zones 1 and 2.",
+        "guidance_short": "PRC 4291: defensible space extends 100 ft from structures (Zones 1 and 2).",
+        "guidance_source": "California Public Resources Code \u00a7 4291 (defensible space).",
+        "guidance_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=4291.",
+        "measure_zero": "Wildland land cover on the parcel's land-cover cell",
+        "measure_adjacent": "Wildland land cover in the adjacent {value} land-cover cell",
+        "criterion": "Wildland land cover within 100 ft (one 30 m land-cover cell)",
+        "source": "PRC 4291 100 ft defensible space; land cover is 30 m resolution",
+        "threshold": 30.0,
+        "units": "m",
+        "parameter": "cond_wildland_dist_m",
+        "reads": [
+          "lc_dist_wildland_m"
+        ],
+        "needs": "an NLCD land cover layer with distance to wildland"
+      },
+      "cond_dense_canopy": {
+        "label": "Dense Canopy",
+        "short": "Dense canopy",
+        "measure": "Tree canopy {value} within 30 m",
+        "finding": "have dense tree canopy within 30 m",
+        "guidance": "",
+        "guidance_short": "",
+        "guidance_source": "",
+        "guidance_url": "",
+        "measure_zero": "",
+        "measure_adjacent": "",
+        "criterion": "Mean tree canopy within 30 m at least 50 %",
+        "source": "Demo threshold",
+        "threshold": 50.0,
+        "units": "percent",
+        "parameter": "cond_canopy_pct",
+        "reads": [
+          "canopy_mean_30m"
+        ],
+        "needs": "a Tree canopy layer with the mean within 30 m"
+      },
+      "cond_steep_slope": {
+        "label": "Steep Slope",
+        "short": "Steep slope",
+        "measure": "Mean slope {value} within 100 m",
+        "finding": "are on steep slopes",
+        "guidance": "",
+        "guidance_short": "",
+        "guidance_source": "",
+        "guidance_url": "",
+        "measure_zero": "",
+        "measure_adjacent": "",
+        "criterion": "Mean slope within 100 m at least 20\u00b0",
+        "source": "Demo threshold; fire spreads faster upslope",
+        "threshold": 20.0,
+        "units": "degrees",
+        "parameter": "cond_slope_deg",
+        "reads": [
+          "elev_slope_mean_100m"
+        ],
+        "needs": "an Elevation layer with the mean slope within 100 m"
+      },
+      "cond_far_from_road": {
+        "label": "Far From a Road",
+        "short": "Far from road",
+        "measure": "Nearest road {value} away",
+        "finding": "are more than 150 ft from a road",
+        "guidance": "Section 503.1.1 covers fire apparatus access roads, which extend to within 150 ft of all portions of a building's exterior walls.",
+        "guidance_short": "Fire Code 503.1.1: apparatus access within 150 ft of a building's exterior walls.",
+        "guidance_source": "California Fire Code (Title 24, Part 9), Section 503.1.1.",
+        "guidance_url": "",
+        "measure_zero": "",
+        "measure_adjacent": "",
+        "criterion": "Nearest road more than 150 ft (45.7 m) away",
+        "source": "California Fire Code 503.1.1 (access within 150 ft)",
+        "threshold": 45.7,
+        "units": "m",
+        "parameter": "cond_road_dist_m",
+        "reads": [
+          "roads_dist_m"
+        ],
+        "needs": "a Roads layer with distance"
+      }
+    }
+  },
+  "fields": {
+    "parcel_profile": [
+      {
+        "name": "parcel_id",
+        "type": "string",
+        "units": null,
+        "group": "id",
+        "description": "Parcel identifier from the parcel_id field role."
+      },
+      {
+        "name": "scored",
+        "type": "boolean",
+        "units": null,
+        "group": "status",
+        "description": "True if the parcel has a profile (an analysis point)."
+      },
+      {
+        "name": "skip_reason",
+        "type": "string",
+        "units": null,
+        "group": "status",
+        "description": "Why the parcel has no profile (no_geometry: empty or missing parcel geometry); null otherwise."
+      },
+      {
+        "name": "point_source",
+        "type": "string",
+        "units": null,
+        "group": "status",
+        "description": "Where the analysis point is: structure_centroid (the main structure, whose centroid is on the parcel), structure_overlap (the main structure has more than half its footprint on the parcel, its centroid elsewhere), structure_shared (a footprint that belongs to another parcel covers at least shared_footprint_min_parcel_pct of this one: attached homes; the point is on this parcel's part of it) or parcel_point (no structure: the parcel's representative point; attributes of the parcel's own structure are null)."
+      },
+      {
+        "name": "year_built",
+        "type": "integer",
+        "units": "year",
+        "group": "parcels",
+        "description": "Year built, from the parcels' year_built field (null when missing or outside 1800 to the reference year)."
+      },
+      {
+        "name": "pre_2008",
+        "type": "boolean",
+        "units": null,
+        "group": "parcels",
+        "description": "True when year_built is 2007 or earlier: built before California's Chapter 7A wildland-urban interface building standards (2008)."
+      },
+      {
+        "name": "land_use",
+        "type": "string",
+        "units": null,
+        "group": "parcels",
+        "description": "Land use, from the parcels' land use field mapped to Residential or Non-residential (null when unmapped)."
+      },
+      {
+        "name": "bldg_present",
+        "type": "boolean",
+        "units": null,
+        "group": "buildings",
+        "description": "True if the parcel has a structure (a footprint of at least min_building_m2 assigned to it); false when its analysis point is the parcel's representative point."
+      },
+      {
+        "name": "bldg_on_parcel",
+        "type": "integer",
+        "units": "count",
+        "group": "buildings",
+        "description": "Structures (footprints of at least min_building_m2) assigned to the parcel: their centroid is inside it or, for a parcel holding no structure centroid, more than half of their footprint is on it (and their centroid is on no other parcel). 0 when there is none."
+      },
+      {
+        "name": "bldg_main_m2",
+        "type": "number",
+        "units": "m2",
+        "group": "buildings",
+        "description": "Footprint area of the parcel's main (largest) structure."
+      },
+      {
+        "name": "bldg_nearest_m",
+        "type": "number",
+        "units": "m",
+        "group": "buildings",
+        "description": "Distance from the main structure's centroid to the nearest other structure's centroid (capped at 500 m)."
+      },
+      {
+        "name": "bldg_nearest_edge_m",
+        "type": "number",
+        "units": "m",
+        "group": "buildings",
+        "description": "Distance from the main structure's footprint to the nearest other structure's footprint, edge to edge (0 when they touch; capped at 500 m)."
+      },
+      {
+        "name": "bldg_count_30m",
+        "type": "integer",
+        "units": "count",
+        "group": "buildings",
+        "description": "Other structures whose centroid is within 30 m of the analysis point (the main structure itself is not counted)."
+      },
+      {
+        "name": "bldg_count_50m",
+        "type": "integer",
+        "units": "count",
+        "group": "buildings",
+        "description": "Other structures whose centroid is within 50 m of the analysis point (the main structure itself is not counted)."
+      },
+      {
+        "name": "bldg_count_100m",
+        "type": "integer",
+        "units": "count",
+        "group": "buildings",
+        "description": "Other structures whose centroid is within 100 m of the analysis point (the main structure itself is not counted)."
+      },
+      {
+        "name": "bldg_footprint_m2_50m",
+        "type": "number",
+        "units": "m2",
+        "group": "buildings",
+        "description": "Total footprint area of all structures inside the 50 m disk around the analysis point, clipped to the disk (main structure included)."
+      },
+      {
+        "name": "bldg_footprint_m2_100m",
+        "type": "number",
+        "units": "m2",
+        "group": "buildings",
+        "description": "Total footprint area of all structures inside the 100 m disk around the analysis point, clipped to the disk (main structure included)."
+      },
+      {
+        "name": "bldg_built_pct_50m",
+        "type": "number",
+        "units": "percent",
+        "group": "buildings",
+        "description": "Built-up share of the land within 50 m: footprint area inside the disk as a percent of the disk area (main structure included)."
+      },
+      {
+        "name": "bldg_built_pct_100m",
+        "type": "number",
+        "units": "percent",
+        "group": "buildings",
+        "description": "Built-up share of the land within 100 m: footprint area inside the disk as a percent of the disk area (main structure included)."
+      },
+      {
+        "name": "bldg_cluster_n",
+        "type": "integer",
+        "units": "count",
+        "group": "buildings",
+        "description": "Structures in the main structure's building cluster (structures within cluster_distance_m of each other, footprint to footprint, are one cluster)."
+      },
+      {
+        "name": "bldg_cluster_footprint_m2",
+        "type": "number",
+        "units": "m2",
+        "group": "buildings",
+        "description": "Total footprint area of the cluster's structures."
+      },
+      {
+        "name": "bldg_cluster_outline_ha",
+        "type": "number",
+        "units": "ha",
+        "group": "buildings",
+        "description": "Area of the cluster outline: the union of its footprints buffered by half of cluster_distance_m."
+      },
+      {
+        "name": "bldg_cluster_built_pct",
+        "type": "number",
+        "units": "percent",
+        "group": "buildings",
+        "description": "Cluster packing: total footprint area as a percent of the cluster outline area."
+      },
+      {
+        "name": "bldg_cluster_edge_dist_m",
+        "type": "number",
+        "units": "m",
+        "group": "buildings",
+        "description": "Distance from the main structure's centroid to the edge of its cluster outline (inner edges around enclosed gaps included)."
+      },
+      {
+        "name": "bldg_cluster_at_edge",
+        "type": "boolean",
+        "units": null,
+        "group": "buildings",
+        "description": "True when the cluster comes within cluster_distance_m of the edge of the buildings data, so it may continue beyond the data (its size is then a lower bound)."
+      },
+      {
+        "name": "lc_share_wildland_500m",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:lc",
+        "description": "Percent of NLCD land cover cells within 500 m that are wildland (codes 41\u201343, 52, 71). Layer 'Annual NLCD Land Cover 2025 (Los Angeles County clip)', profile Land cover (NLCD)."
+      },
+      {
+        "name": "lc_dist_wildland_m",
+        "type": "number",
+        "units": "m",
+        "group": "layer:lc",
+        "description": "Distance from the analysis point's cell to the nearest wildland NLCD land cover cell (center to center; capped at 2,500 m). Layer 'Annual NLCD Land Cover 2025 (Los Angeles County clip)', profile Land cover (NLCD)."
+      },
+      {
+        "name": "station_dist_m",
+        "type": "number",
+        "units": "m",
+        "group": "layer:station",
+        "description": "Distance from the analysis point to the nearest point of 'LA County Fire Stations (LMS) clipped to 61165e6c'. Layer 'LA County Fire Stations (LMS) clipped to 61165e6c', profile Points."
+      },
+      {
+        "name": "fire_yrs_since_1000m",
+        "type": "number",
+        "units": "years",
+        "group": "layer:fire",
+        "description": "Years from the newest polygon of 'California Fire Perimeters' within 1000 m of the analysis point to reference_date (null if none). Layer 'California Fire Perimeters', profile Dated polygons."
+      },
+      {
+        "name": "fire_count_since_1950",
+        "type": "integer",
+        "units": "count",
+        "group": "layer:fire",
+        "description": "Number of polygon of 'California Fire Perimeters's from 1950 to reference_date that contain the analysis point. Layer 'California Fire Perimeters', profile Dated polygons."
+      },
+      {
+        "name": "fire_districts_name",
+        "type": "string",
+        "units": null,
+        "group": "layer:fire_districts",
+        "description": "Field 'Name' of 'California Local Fire Districts' at the analysis point (the first polygon in file order if several). Layer 'California Local Fire Districts', profile Polygon attributes."
+      },
+      {
+        "name": "treat_yrs_since_1000m",
+        "type": "number",
+        "units": "years",
+        "group": "layer:treat",
+        "description": "Years from the newest polygon of 'California Wildfire & Landscape Resilience Interagency Treatments 2026' within 1000 m of the analysis point to reference_date (null if none). Layer 'California Wildfire & Landscape Resilience Interagency Treatments 2026', profile Dated polygons."
+      },
+      {
+        "name": "treat_count_since_1950",
+        "type": "integer",
+        "units": "count",
+        "group": "layer:treat",
+        "description": "Number of polygon of 'California Wildfire & Landscape Resilience Interagency Treatments 2026's from 1950 to reference_date that contain the analysis point. Layer 'California Wildfire & Landscape Resilience Interagency Treatments 2026', profile Dated polygons."
+      },
+      {
+        "name": "fuel_share_burnable_500m",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:fuel",
+        "description": "Percent of FBFM40 fuel model cells within 500 m that are burnable (codes 101\u2013204). Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_burnable_1000m",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:fuel",
+        "description": "Percent of FBFM40 fuel model cells within 1000 m that are burnable (codes 101\u2013204). Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_shrub_500m",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:fuel",
+        "description": "Percent of FBFM40 fuel model cells within 500 m that are shrub (codes 141\u2013149). Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_shrub_1000m",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:fuel",
+        "description": "Percent of FBFM40 fuel model cells within 1000 m that are shrub (codes 141\u2013149). Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_burnable_upwind_1000m",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:fuel",
+        "description": "Percent of FBFM40 fuel model cells that are burnable in a 90\u00b0 wedge of radius 1000 m toward upwind_direction_deg (the direction the wind comes from). Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_shrub_upwind_1000m",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:fuel",
+        "description": "Percent of FBFM40 fuel model cells that are shrub in a 90\u00b0 wedge of radius 1000 m toward upwind_direction_deg (the direction the wind comes from). Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "lra_class",
+        "type": "string",
+        "units": null,
+        "group": "layer:lra",
+        "description": "Highest class of 'Local Responsibility Area Fire Hazard Severity Zones' at the analysis point (Moderate < High < Very High, as mapped in the request's value map); with several polygons, the highest. Layer 'Local Responsibility Area Fire Hazard Severity Zones', profile Hazard classes (polygons)."
+      },
+      {
+        "name": "canopy_mean_30m",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:canopy",
+        "description": "Mean tree canopy cover within 30 m of the analysis point. Layer 'NLCD Tree Canopy Cover 2025 (Los Angeles County clip)', profile Tree canopy cover (%)."
+      },
+      {
+        "name": "canopy_mean_100m",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:canopy",
+        "description": "Mean tree canopy cover within 100 m of the analysis point. Layer 'NLCD Tree Canopy Cover 2025 (Los Angeles County clip)', profile Tree canopy cover (%)."
+      },
+      {
+        "name": "wui_class",
+        "type": "string",
+        "units": null,
+        "group": "layer:wui",
+        "description": "WUI class of 'SILVIS Wildland-Urban Interface' at the analysis point (Interface, Intermix, Non-WUI, as mapped in the request's value map; the first polygon in file order if several). Layer 'SILVIS Wildland-Urban Interface', profile WUI classes (polygons)."
+      },
+      {
+        "name": "wui_housing_density",
+        "type": "number",
+        "units": "housing units per km2",
+        "group": "layer:wui",
+        "description": "Housing density of 'SILVIS Wildland-Urban Interface' at the analysis point (the layer's own units). Layer 'SILVIS Wildland-Urban Interface', profile WUI classes (polygons)."
+      },
+      {
+        "name": "sra_class",
+        "type": "string",
+        "units": null,
+        "group": "layer:sra",
+        "description": "Highest class of 'State Responsibility Area Fire Hazard Severity Zones' at the analysis point (Very High, as mapped in the request's value map); with several polygons, the highest. Layer 'State Responsibility Area Fire Hazard Severity Zones', profile Hazard classes (polygons)."
+      },
+      {
+        "name": "roads_dist_m",
+        "type": "number",
+        "units": "m",
+        "group": "layer:roads",
+        "description": "Distance from the analysis point to the nearest road. Layer 'TIGER/Line Roads (Los Angeles County) clipped to ad1993c9', profile Roads."
+      },
+      {
+        "name": "roads_name",
+        "type": "string",
+        "units": null,
+        "group": "layer:roads",
+        "description": "Name of the nearest road (field 'FULLNAME'). Layer 'TIGER/Line Roads (Los Angeles County) clipped to ad1993c9', profile Roads."
+      },
+      {
+        "name": "elev_m",
+        "type": "number",
+        "units": "m",
+        "group": "layer:elev",
+        "description": "Elevation of the analysis point's cell. Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "elev_slope_mean_100m",
+        "type": "number",
+        "units": "degrees",
+        "group": "layer:elev",
+        "description": "Mean terrain slope within 100 m of the analysis point (Horn's method). Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "elev_slope_max_100m",
+        "type": "number",
+        "units": "degrees",
+        "group": "layer:elev",
+        "description": "Maximum terrain slope within 100 m of the analysis point (Horn's method). Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "elev_tpi_300m",
+        "type": "number",
+        "units": "m",
+        "group": "layer:elev",
+        "description": "Topographic position: elevation of the point minus the mean elevation within 300 m (positive = above its surroundings). Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "elev_aspect_sw",
+        "type": "number",
+        "units": "cosine (-1 to 1)",
+        "group": "layer:elev",
+        "description": "cos(aspect \u2212 225\u00b0) at the analysis point: +1 = southwest-facing, \u22121 = northeast-facing, 0 on flat ground (slope < 0.5\u00b0). Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "cond_pre2008",
+        "type": "boolean",
+        "units": null,
+        "group": "conditions",
+        "description": "Condition present: Year built 2007 or earlier. Source: California Building Code Chapter 7A (WUI construction), new buildings from 2008. Null where not assessed. Reads year_built."
+      },
+      {
+        "name": "cond_neighbor_30ft",
+        "type": "boolean",
+        "units": null,
+        "group": "conditions",
+        "description": "Condition present: Another structure within 30 ft (9.1 m), footprint edge to edge. Source: Defensible-space Zone 1 (5\u201330 ft), PRC 4291. Null where not assessed. Reads bldg_nearest_edge_m."
+      },
+      {
+        "name": "cond_very_high_fhsz",
+        "type": "boolean",
+        "units": null,
+        "group": "conditions",
+        "description": "Condition present: In a Very High Fire Hazard Severity Zone. Source: CAL FIRE FHSZ. Null where not assessed. Reads lra_class, sra_class."
+      },
+      {
+        "name": "cond_wildland_100ft",
+        "type": "boolean",
+        "units": null,
+        "group": "conditions",
+        "description": "Condition present: Wildland land cover within 100 ft (one 30 m land-cover cell). Source: PRC 4291 100 ft defensible space; land cover is 30 m resolution. Null where not assessed. Reads lc_dist_wildland_m."
+      },
+      {
+        "name": "cond_dense_canopy",
+        "type": "boolean",
+        "units": null,
+        "group": "conditions",
+        "description": "Condition present: Mean tree canopy within 30 m at least 50 %. Source: Demo threshold. Null where not assessed. Reads canopy_mean_30m."
+      },
+      {
+        "name": "cond_steep_slope",
+        "type": "boolean",
+        "units": null,
+        "group": "conditions",
+        "description": "Condition present: Mean slope within 100 m at least 20\u00b0. Source: Demo threshold; fire spreads faster upslope. Null where not assessed. Reads elev_slope_mean_100m."
+      },
+      {
+        "name": "cond_far_from_road",
+        "type": "boolean",
+        "units": null,
+        "group": "conditions",
+        "description": "Condition present: Nearest road more than 150 ft (45.7 m) away. Source: California Fire Code 503.1.1 (access within 150 ft). Null where not assessed. Reads roads_dist_m."
+      },
+      {
+        "name": "conditions_present",
+        "type": "integer",
+        "units": "count",
+        "group": "conditions",
+        "description": "Number of conditions present (the condition flags that are true). A count of conditions to review, not a score."
+      },
+      {
+        "name": "conditions_assessed",
+        "type": "integer",
+        "units": "count",
+        "group": "conditions",
+        "description": "Number of conditions assessed (the condition flags that are not null)."
+      },
+      {
+        "name": "bldg_on_parcel_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Within-run percentile (0\u2013100) of bldg_on_parcel among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only."
+      },
+      {
+        "name": "bldg_main_m2_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Within-run percentile (0\u2013100) of bldg_main_m2 among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only."
+      },
+      {
+        "name": "bldg_nearest_m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Within-run percentile (0\u2013100) of bldg_nearest_m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only."
+      },
+      {
+        "name": "bldg_nearest_edge_m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Within-run percentile (0\u2013100) of bldg_nearest_edge_m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only."
+      },
+      {
+        "name": "bldg_count_30m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Within-run percentile (0\u2013100) of bldg_count_30m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only."
+      },
+      {
+        "name": "bldg_count_50m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Within-run percentile (0\u2013100) of bldg_count_50m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only."
+      },
+      {
+        "name": "bldg_count_100m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Within-run percentile (0\u2013100) of bldg_count_100m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only."
+      },
+      {
+        "name": "bldg_footprint_m2_50m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Within-run percentile (0\u2013100) of bldg_footprint_m2_50m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only."
+      },
+      {
+        "name": "bldg_footprint_m2_100m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Within-run percentile (0\u2013100) of bldg_footprint_m2_100m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only."
+      },
+      {
+        "name": "bldg_built_pct_50m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Within-run percentile (0\u2013100) of bldg_built_pct_50m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only."
+      },
+      {
+        "name": "bldg_built_pct_100m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Within-run percentile (0\u2013100) of bldg_built_pct_100m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only."
+      },
+      {
+        "name": "bldg_cluster_n_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Within-run percentile (0\u2013100) of bldg_cluster_n among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only."
+      },
+      {
+        "name": "bldg_cluster_footprint_m2_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Within-run percentile (0\u2013100) of bldg_cluster_footprint_m2 among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only."
+      },
+      {
+        "name": "bldg_cluster_outline_ha_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Within-run percentile (0\u2013100) of bldg_cluster_outline_ha among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only."
+      },
+      {
+        "name": "bldg_cluster_built_pct_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Within-run percentile (0\u2013100) of bldg_cluster_built_pct among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only."
+      },
+      {
+        "name": "bldg_cluster_edge_dist_m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Within-run percentile (0\u2013100) of bldg_cluster_edge_dist_m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only."
+      },
+      {
+        "name": "lc_share_wildland_500m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:lc",
+        "description": "Within-run percentile (0\u2013100) of lc_share_wildland_500m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'Annual NLCD Land Cover 2025 (Los Angeles County clip)', profile Land cover (NLCD)."
+      },
+      {
+        "name": "lc_dist_wildland_m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:lc",
+        "description": "Within-run percentile (0\u2013100) of lc_dist_wildland_m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'Annual NLCD Land Cover 2025 (Los Angeles County clip)', profile Land cover (NLCD)."
+      },
+      {
+        "name": "station_dist_m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:station",
+        "description": "Within-run percentile (0\u2013100) of station_dist_m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'LA County Fire Stations (LMS) clipped to 61165e6c', profile Points."
+      },
+      {
+        "name": "fire_yrs_since_1000m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:fire",
+        "description": "Within-run percentile (0\u2013100) of fire_yrs_since_1000m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'California Fire Perimeters', profile Dated polygons."
+      },
+      {
+        "name": "fire_count_since_1950_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:fire",
+        "description": "Within-run percentile (0\u2013100) of fire_count_since_1950 among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'California Fire Perimeters', profile Dated polygons."
+      },
+      {
+        "name": "treat_yrs_since_1000m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:treat",
+        "description": "Within-run percentile (0\u2013100) of treat_yrs_since_1000m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'California Wildfire & Landscape Resilience Interagency Treatments 2026', profile Dated polygons."
+      },
+      {
+        "name": "treat_count_since_1950_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:treat",
+        "description": "Within-run percentile (0\u2013100) of treat_count_since_1950 among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'California Wildfire & Landscape Resilience Interagency Treatments 2026', profile Dated polygons."
+      },
+      {
+        "name": "fuel_share_burnable_500m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:fuel",
+        "description": "Within-run percentile (0\u2013100) of fuel_share_burnable_500m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_burnable_1000m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:fuel",
+        "description": "Within-run percentile (0\u2013100) of fuel_share_burnable_1000m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_shrub_500m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:fuel",
+        "description": "Within-run percentile (0\u2013100) of fuel_share_shrub_500m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_shrub_1000m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:fuel",
+        "description": "Within-run percentile (0\u2013100) of fuel_share_shrub_1000m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_burnable_upwind_1000m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:fuel",
+        "description": "Within-run percentile (0\u2013100) of fuel_share_burnable_upwind_1000m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_shrub_upwind_1000m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:fuel",
+        "description": "Within-run percentile (0\u2013100) of fuel_share_shrub_upwind_1000m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "canopy_mean_30m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:canopy",
+        "description": "Within-run percentile (0\u2013100) of canopy_mean_30m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'NLCD Tree Canopy Cover 2025 (Los Angeles County clip)', profile Tree canopy cover (%)."
+      },
+      {
+        "name": "canopy_mean_100m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:canopy",
+        "description": "Within-run percentile (0\u2013100) of canopy_mean_100m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'NLCD Tree Canopy Cover 2025 (Los Angeles County clip)', profile Tree canopy cover (%)."
+      },
+      {
+        "name": "wui_housing_density_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:wui",
+        "description": "Within-run percentile (0\u2013100) of wui_housing_density among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'SILVIS Wildland-Urban Interface', profile WUI classes (polygons)."
+      },
+      {
+        "name": "roads_dist_m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:roads",
+        "description": "Within-run percentile (0\u2013100) of roads_dist_m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'TIGER/Line Roads (Los Angeles County) clipped to ad1993c9', profile Roads."
+      },
+      {
+        "name": "elev_m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:elev",
+        "description": "Within-run percentile (0\u2013100) of elev_m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "elev_slope_mean_100m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:elev",
+        "description": "Within-run percentile (0\u2013100) of elev_slope_mean_100m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "elev_slope_max_100m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:elev",
+        "description": "Within-run percentile (0\u2013100) of elev_slope_max_100m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "elev_tpi_300m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:elev",
+        "description": "Within-run percentile (0\u2013100) of elev_tpi_300m among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "elev_aspect_sw_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:elev",
+        "description": "Within-run percentile (0\u2013100) of elev_aspect_sw among parcels where it is not null (mid-rank; ties share the average rank). Position within this run only. Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "plugin_version",
+        "type": "string",
+        "units": null,
+        "group": "provenance",
+        "description": "Plugin version that produced this row."
+      },
+      {
+        "name": "run_id",
+        "type": "string",
+        "units": null,
+        "group": "provenance",
+        "description": "Run identifier."
+      }
+    ],
+    "cluster_summary": [
+      {
+        "name": "cluster_id",
+        "type": "string",
+        "units": null,
+        "group": "id",
+        "description": "Building cluster id (c + 6 digits; numbered by the cluster's lowest footprint centroid)."
+      },
+      {
+        "name": "n_parcels",
+        "type": "integer",
+        "units": "count",
+        "group": "summary",
+        "description": "Parcels in the unit."
+      },
+      {
+        "name": "n_profiled",
+        "type": "integer",
+        "units": "count",
+        "group": "summary",
+        "description": "Parcels in the unit with a profile (an analysis point)."
+      },
+      {
+        "name": "n_buildings",
+        "type": "integer",
+        "units": "count",
+        "group": "summary",
+        "description": "Structures in the unit (centroid inside it; for clusters, the cluster's structures), including structures on parcels not profiled."
+      },
+      {
+        "name": "bldg_density_per_km2",
+        "type": "number",
+        "units": "per km2",
+        "group": "summary",
+        "description": "Structures per km\u00b2 of unit area (clusters: the area of their member parcels)."
+      },
+      {
+        "name": "bldg_spacing_median_m",
+        "type": "number",
+        "units": "m",
+        "group": "summary",
+        "description": "Median bldg_nearest_m over the unit's profiled parcels."
+      },
+      {
+        "name": "year_built_mean",
+        "type": "number",
+        "units": "year",
+        "group": "parcels",
+        "description": "Mean year_built over the unit's parcels with a value."
+      },
+      {
+        "name": "pre_2008_share",
+        "type": "number",
+        "units": "fraction",
+        "group": "parcels",
+        "description": "Share of the unit's parcels with a value where pre_2008 is true (null values excluded)."
+      },
+      {
+        "name": "land_use_dominant",
+        "type": "string",
+        "units": null,
+        "group": "parcels",
+        "description": "Most frequent land_use among the unit's profiled parcels (ties: alphabetically first)."
+      },
+      {
+        "name": "land_use_share_residential",
+        "type": "number",
+        "units": "fraction",
+        "group": "parcels",
+        "description": "Share of the unit's profiled parcels with land_use = Residential."
+      },
+      {
+        "name": "land_use_share_non_residential",
+        "type": "number",
+        "units": "fraction",
+        "group": "parcels",
+        "description": "Share of the unit's profiled parcels with land_use = Non-residential."
+      },
+      {
+        "name": "bldg_present_share",
+        "type": "number",
+        "units": "fraction",
+        "group": "buildings",
+        "description": "Share of the unit's profiled parcels where bldg_present is true (null values excluded)."
+      },
+      {
+        "name": "bldg_on_parcel_mean",
+        "type": "number",
+        "units": "count",
+        "group": "buildings",
+        "description": "Mean bldg_on_parcel over the unit's profiled parcels."
+      },
+      {
+        "name": "bldg_main_m2_mean",
+        "type": "number",
+        "units": "m2",
+        "group": "buildings",
+        "description": "Mean bldg_main_m2 over the unit's profiled parcels."
+      },
+      {
+        "name": "bldg_nearest_m_mean",
+        "type": "number",
+        "units": "m",
+        "group": "buildings",
+        "description": "Mean bldg_nearest_m over the unit's profiled parcels."
+      },
+      {
+        "name": "bldg_nearest_edge_m_mean",
+        "type": "number",
+        "units": "m",
+        "group": "buildings",
+        "description": "Mean bldg_nearest_edge_m over the unit's profiled parcels."
+      },
+      {
+        "name": "bldg_count_30m_mean",
+        "type": "number",
+        "units": "count",
+        "group": "buildings",
+        "description": "Mean bldg_count_30m over the unit's profiled parcels."
+      },
+      {
+        "name": "bldg_count_50m_mean",
+        "type": "number",
+        "units": "count",
+        "group": "buildings",
+        "description": "Mean bldg_count_50m over the unit's profiled parcels."
+      },
+      {
+        "name": "bldg_count_100m_mean",
+        "type": "number",
+        "units": "count",
+        "group": "buildings",
+        "description": "Mean bldg_count_100m over the unit's profiled parcels."
+      },
+      {
+        "name": "bldg_footprint_m2_50m_mean",
+        "type": "number",
+        "units": "m2",
+        "group": "buildings",
+        "description": "Mean bldg_footprint_m2_50m over the unit's profiled parcels."
+      },
+      {
+        "name": "bldg_footprint_m2_100m_mean",
+        "type": "number",
+        "units": "m2",
+        "group": "buildings",
+        "description": "Mean bldg_footprint_m2_100m over the unit's profiled parcels."
+      },
+      {
+        "name": "bldg_built_pct_50m_mean",
+        "type": "number",
+        "units": "percent",
+        "group": "buildings",
+        "description": "Mean bldg_built_pct_50m over the unit's profiled parcels."
+      },
+      {
+        "name": "bldg_built_pct_100m_mean",
+        "type": "number",
+        "units": "percent",
+        "group": "buildings",
+        "description": "Mean bldg_built_pct_100m over the unit's profiled parcels."
+      },
+      {
+        "name": "bldg_cluster_n_mean",
+        "type": "number",
+        "units": "count",
+        "group": "buildings",
+        "description": "Mean bldg_cluster_n over the unit's profiled parcels."
+      },
+      {
+        "name": "bldg_cluster_footprint_m2_mean",
+        "type": "number",
+        "units": "m2",
+        "group": "buildings",
+        "description": "Mean bldg_cluster_footprint_m2 over the unit's profiled parcels."
+      },
+      {
+        "name": "bldg_cluster_outline_ha_mean",
+        "type": "number",
+        "units": "ha",
+        "group": "buildings",
+        "description": "Mean bldg_cluster_outline_ha over the unit's profiled parcels."
+      },
+      {
+        "name": "bldg_cluster_built_pct_mean",
+        "type": "number",
+        "units": "percent",
+        "group": "buildings",
+        "description": "Mean bldg_cluster_built_pct over the unit's profiled parcels."
+      },
+      {
+        "name": "bldg_cluster_edge_dist_m_mean",
+        "type": "number",
+        "units": "m",
+        "group": "buildings",
+        "description": "Mean bldg_cluster_edge_dist_m over the unit's profiled parcels."
+      },
+      {
+        "name": "bldg_cluster_at_edge_share",
+        "type": "number",
+        "units": "fraction",
+        "group": "buildings",
+        "description": "Share of the unit's profiled parcels where bldg_cluster_at_edge is true (null values excluded)."
+      },
+      {
+        "name": "lc_share_wildland_500m_mean",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:lc",
+        "description": "Mean lc_share_wildland_500m over the unit's profiled parcels. Layer 'Annual NLCD Land Cover 2025 (Los Angeles County clip)', profile Land cover (NLCD)."
+      },
+      {
+        "name": "lc_dist_wildland_m_mean",
+        "type": "number",
+        "units": "m",
+        "group": "layer:lc",
+        "description": "Mean lc_dist_wildland_m over the unit's profiled parcels. Layer 'Annual NLCD Land Cover 2025 (Los Angeles County clip)', profile Land cover (NLCD)."
+      },
+      {
+        "name": "station_dist_m_mean",
+        "type": "number",
+        "units": "m",
+        "group": "layer:station",
+        "description": "Mean station_dist_m over the unit's profiled parcels. Layer 'LA County Fire Stations (LMS) clipped to 61165e6c', profile Points."
+      },
+      {
+        "name": "fire_yrs_since_1000m_mean",
+        "type": "number",
+        "units": "years",
+        "group": "layer:fire",
+        "description": "Mean fire_yrs_since_1000m over the unit's profiled parcels. Layer 'California Fire Perimeters', profile Dated polygons."
+      },
+      {
+        "name": "fire_count_since_1950_mean",
+        "type": "number",
+        "units": "count",
+        "group": "layer:fire",
+        "description": "Mean fire_count_since_1950 over the unit's profiled parcels. Layer 'California Fire Perimeters', profile Dated polygons."
+      },
+      {
+        "name": "fire_districts_name_dominant",
+        "type": "string",
+        "units": null,
+        "group": "layer:fire_districts",
+        "description": "Most frequent fire_districts_name among the unit's profiled parcels (ties: alphabetically first). Layer 'California Local Fire Districts', profile Polygon attributes."
+      },
+      {
+        "name": "treat_yrs_since_1000m_mean",
+        "type": "number",
+        "units": "years",
+        "group": "layer:treat",
+        "description": "Mean treat_yrs_since_1000m over the unit's profiled parcels. Layer 'California Wildfire & Landscape Resilience Interagency Treatments 2026', profile Dated polygons."
+      },
+      {
+        "name": "treat_count_since_1950_mean",
+        "type": "number",
+        "units": "count",
+        "group": "layer:treat",
+        "description": "Mean treat_count_since_1950 over the unit's profiled parcels. Layer 'California Wildfire & Landscape Resilience Interagency Treatments 2026', profile Dated polygons."
+      },
+      {
+        "name": "fuel_share_burnable_500m_mean",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:fuel",
+        "description": "Mean fuel_share_burnable_500m over the unit's profiled parcels. Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_burnable_1000m_mean",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:fuel",
+        "description": "Mean fuel_share_burnable_1000m over the unit's profiled parcels. Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_shrub_500m_mean",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:fuel",
+        "description": "Mean fuel_share_shrub_500m over the unit's profiled parcels. Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_shrub_1000m_mean",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:fuel",
+        "description": "Mean fuel_share_shrub_1000m over the unit's profiled parcels. Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_burnable_upwind_1000m_mean",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:fuel",
+        "description": "Mean fuel_share_burnable_upwind_1000m over the unit's profiled parcels. Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_shrub_upwind_1000m_mean",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:fuel",
+        "description": "Mean fuel_share_shrub_upwind_1000m over the unit's profiled parcels. Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "lra_class_dominant",
+        "type": "string",
+        "units": null,
+        "group": "layer:lra",
+        "description": "Most frequent lra_class among the unit's profiled parcels (ties: alphabetically first). Layer 'Local Responsibility Area Fire Hazard Severity Zones', profile Hazard classes (polygons)."
+      },
+      {
+        "name": "lra_class_share_moderate",
+        "type": "number",
+        "units": "fraction",
+        "group": "layer:lra",
+        "description": "Share of the unit's profiled parcels with lra_class = Moderate. Layer 'Local Responsibility Area Fire Hazard Severity Zones', profile Hazard classes (polygons)."
+      },
+      {
+        "name": "lra_class_share_high",
+        "type": "number",
+        "units": "fraction",
+        "group": "layer:lra",
+        "description": "Share of the unit's profiled parcels with lra_class = High. Layer 'Local Responsibility Area Fire Hazard Severity Zones', profile Hazard classes (polygons)."
+      },
+      {
+        "name": "lra_class_share_very_high",
+        "type": "number",
+        "units": "fraction",
+        "group": "layer:lra",
+        "description": "Share of the unit's profiled parcels with lra_class = Very High. Layer 'Local Responsibility Area Fire Hazard Severity Zones', profile Hazard classes (polygons)."
+      },
+      {
+        "name": "canopy_mean_30m_mean",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:canopy",
+        "description": "Mean canopy_mean_30m over the unit's profiled parcels. Layer 'NLCD Tree Canopy Cover 2025 (Los Angeles County clip)', profile Tree canopy cover (%)."
+      },
+      {
+        "name": "canopy_mean_100m_mean",
+        "type": "number",
+        "units": "percent",
+        "group": "layer:canopy",
+        "description": "Mean canopy_mean_100m over the unit's profiled parcels. Layer 'NLCD Tree Canopy Cover 2025 (Los Angeles County clip)', profile Tree canopy cover (%)."
+      },
+      {
+        "name": "wui_class_dominant",
+        "type": "string",
+        "units": null,
+        "group": "layer:wui",
+        "description": "Most frequent wui_class among the unit's profiled parcels (ties: alphabetically first). Layer 'SILVIS Wildland-Urban Interface', profile WUI classes (polygons)."
+      },
+      {
+        "name": "wui_class_share_interface",
+        "type": "number",
+        "units": "fraction",
+        "group": "layer:wui",
+        "description": "Share of the unit's profiled parcels with wui_class = Interface. Layer 'SILVIS Wildland-Urban Interface', profile WUI classes (polygons)."
+      },
+      {
+        "name": "wui_class_share_intermix",
+        "type": "number",
+        "units": "fraction",
+        "group": "layer:wui",
+        "description": "Share of the unit's profiled parcels with wui_class = Intermix. Layer 'SILVIS Wildland-Urban Interface', profile WUI classes (polygons)."
+      },
+      {
+        "name": "wui_class_share_non_wui",
+        "type": "number",
+        "units": "fraction",
+        "group": "layer:wui",
+        "description": "Share of the unit's profiled parcels with wui_class = Non-WUI. Layer 'SILVIS Wildland-Urban Interface', profile WUI classes (polygons)."
+      },
+      {
+        "name": "wui_housing_density_mean",
+        "type": "number",
+        "units": "housing units per km2",
+        "group": "layer:wui",
+        "description": "Mean wui_housing_density over the unit's profiled parcels. Layer 'SILVIS Wildland-Urban Interface', profile WUI classes (polygons)."
+      },
+      {
+        "name": "sra_class_dominant",
+        "type": "string",
+        "units": null,
+        "group": "layer:sra",
+        "description": "Most frequent sra_class among the unit's profiled parcels (ties: alphabetically first). Layer 'State Responsibility Area Fire Hazard Severity Zones', profile Hazard classes (polygons)."
+      },
+      {
+        "name": "sra_class_share_very_high",
+        "type": "number",
+        "units": "fraction",
+        "group": "layer:sra",
+        "description": "Share of the unit's profiled parcels with sra_class = Very High. Layer 'State Responsibility Area Fire Hazard Severity Zones', profile Hazard classes (polygons)."
+      },
+      {
+        "name": "roads_dist_m_mean",
+        "type": "number",
+        "units": "m",
+        "group": "layer:roads",
+        "description": "Mean roads_dist_m over the unit's profiled parcels. Layer 'TIGER/Line Roads (Los Angeles County) clipped to ad1993c9', profile Roads."
+      },
+      {
+        "name": "roads_name_dominant",
+        "type": "string",
+        "units": null,
+        "group": "layer:roads",
+        "description": "Most frequent roads_name among the unit's profiled parcels (ties: alphabetically first). Layer 'TIGER/Line Roads (Los Angeles County) clipped to ad1993c9', profile Roads."
+      },
+      {
+        "name": "elev_m_mean",
+        "type": "number",
+        "units": "m",
+        "group": "layer:elev",
+        "description": "Mean elev_m over the unit's profiled parcels. Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "elev_slope_mean_100m_mean",
+        "type": "number",
+        "units": "degrees",
+        "group": "layer:elev",
+        "description": "Mean elev_slope_mean_100m over the unit's profiled parcels. Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "elev_slope_max_100m_mean",
+        "type": "number",
+        "units": "degrees",
+        "group": "layer:elev",
+        "description": "Mean elev_slope_max_100m over the unit's profiled parcels. Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "elev_tpi_300m_mean",
+        "type": "number",
+        "units": "m",
+        "group": "layer:elev",
+        "description": "Mean elev_tpi_300m over the unit's profiled parcels. Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "elev_aspect_sw_mean",
+        "type": "number",
+        "units": "cosine (-1 to 1)",
+        "group": "layer:elev",
+        "description": "Mean elev_aspect_sw over the unit's profiled parcels. Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "cond_pre2008_share",
+        "type": "number",
+        "units": "fraction",
+        "group": "conditions",
+        "description": "Share of the unit's profiled parcels where cond_pre2008 is true (null values excluded)."
+      },
+      {
+        "name": "cond_neighbor_30ft_share",
+        "type": "number",
+        "units": "fraction",
+        "group": "conditions",
+        "description": "Share of the unit's profiled parcels where cond_neighbor_30ft is true (null values excluded)."
+      },
+      {
+        "name": "cond_very_high_fhsz_share",
+        "type": "number",
+        "units": "fraction",
+        "group": "conditions",
+        "description": "Share of the unit's profiled parcels where cond_very_high_fhsz is true (null values excluded)."
+      },
+      {
+        "name": "cond_wildland_100ft_share",
+        "type": "number",
+        "units": "fraction",
+        "group": "conditions",
+        "description": "Share of the unit's profiled parcels where cond_wildland_100ft is true (null values excluded)."
+      },
+      {
+        "name": "cond_dense_canopy_share",
+        "type": "number",
+        "units": "fraction",
+        "group": "conditions",
+        "description": "Share of the unit's profiled parcels where cond_dense_canopy is true (null values excluded)."
+      },
+      {
+        "name": "cond_steep_slope_share",
+        "type": "number",
+        "units": "fraction",
+        "group": "conditions",
+        "description": "Share of the unit's profiled parcels where cond_steep_slope is true (null values excluded)."
+      },
+      {
+        "name": "cond_far_from_road_share",
+        "type": "number",
+        "units": "fraction",
+        "group": "conditions",
+        "description": "Share of the unit's profiled parcels where cond_far_from_road is true (null values excluded)."
+      },
+      {
+        "name": "conditions_present_mean",
+        "type": "number",
+        "units": "count",
+        "group": "conditions",
+        "description": "Mean conditions_present over the unit's profiled parcels."
+      },
+      {
+        "name": "conditions_assessed_mean",
+        "type": "number",
+        "units": "count",
+        "group": "conditions",
+        "description": "Mean conditions_assessed over the unit's profiled parcels."
+      },
+      {
+        "name": "bldg_density_per_km2_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "summary",
+        "description": "Percentile (0\u2013100) of bldg_density_per_km2 across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "bldg_spacing_median_m_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "summary",
+        "description": "Percentile (0\u2013100) of bldg_spacing_median_m across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "year_built_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "parcels",
+        "description": "Percentile (0\u2013100) of year_built_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "bldg_on_parcel_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Percentile (0\u2013100) of bldg_on_parcel_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "bldg_main_m2_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Percentile (0\u2013100) of bldg_main_m2_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "bldg_nearest_m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Percentile (0\u2013100) of bldg_nearest_m_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "bldg_nearest_edge_m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Percentile (0\u2013100) of bldg_nearest_edge_m_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "bldg_count_30m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Percentile (0\u2013100) of bldg_count_30m_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "bldg_count_50m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Percentile (0\u2013100) of bldg_count_50m_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "bldg_count_100m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Percentile (0\u2013100) of bldg_count_100m_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "bldg_footprint_m2_50m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Percentile (0\u2013100) of bldg_footprint_m2_50m_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "bldg_footprint_m2_100m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Percentile (0\u2013100) of bldg_footprint_m2_100m_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "bldg_built_pct_50m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Percentile (0\u2013100) of bldg_built_pct_50m_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "bldg_built_pct_100m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Percentile (0\u2013100) of bldg_built_pct_100m_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "bldg_cluster_n_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Percentile (0\u2013100) of bldg_cluster_n_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "bldg_cluster_footprint_m2_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Percentile (0\u2013100) of bldg_cluster_footprint_m2_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "bldg_cluster_outline_ha_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Percentile (0\u2013100) of bldg_cluster_outline_ha_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "bldg_cluster_built_pct_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Percentile (0\u2013100) of bldg_cluster_built_pct_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "bldg_cluster_edge_dist_m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "buildings",
+        "description": "Percentile (0\u2013100) of bldg_cluster_edge_dist_m_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "lc_share_wildland_500m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:lc",
+        "description": "Percentile (0\u2013100) of lc_share_wildland_500m_mean across this layer's units that are not suppressed (mid-rank). Layer 'Annual NLCD Land Cover 2025 (Los Angeles County clip)', profile Land cover (NLCD)."
+      },
+      {
+        "name": "lc_dist_wildland_m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:lc",
+        "description": "Percentile (0\u2013100) of lc_dist_wildland_m_mean across this layer's units that are not suppressed (mid-rank). Layer 'Annual NLCD Land Cover 2025 (Los Angeles County clip)', profile Land cover (NLCD)."
+      },
+      {
+        "name": "station_dist_m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:station",
+        "description": "Percentile (0\u2013100) of station_dist_m_mean across this layer's units that are not suppressed (mid-rank). Layer 'LA County Fire Stations (LMS) clipped to 61165e6c', profile Points."
+      },
+      {
+        "name": "fire_yrs_since_1000m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:fire",
+        "description": "Percentile (0\u2013100) of fire_yrs_since_1000m_mean across this layer's units that are not suppressed (mid-rank). Layer 'California Fire Perimeters', profile Dated polygons."
+      },
+      {
+        "name": "fire_count_since_1950_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:fire",
+        "description": "Percentile (0\u2013100) of fire_count_since_1950_mean across this layer's units that are not suppressed (mid-rank). Layer 'California Fire Perimeters', profile Dated polygons."
+      },
+      {
+        "name": "treat_yrs_since_1000m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:treat",
+        "description": "Percentile (0\u2013100) of treat_yrs_since_1000m_mean across this layer's units that are not suppressed (mid-rank). Layer 'California Wildfire & Landscape Resilience Interagency Treatments 2026', profile Dated polygons."
+      },
+      {
+        "name": "treat_count_since_1950_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:treat",
+        "description": "Percentile (0\u2013100) of treat_count_since_1950_mean across this layer's units that are not suppressed (mid-rank). Layer 'California Wildfire & Landscape Resilience Interagency Treatments 2026', profile Dated polygons."
+      },
+      {
+        "name": "fuel_share_burnable_500m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:fuel",
+        "description": "Percentile (0\u2013100) of fuel_share_burnable_500m_mean across this layer's units that are not suppressed (mid-rank). Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_burnable_1000m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:fuel",
+        "description": "Percentile (0\u2013100) of fuel_share_burnable_1000m_mean across this layer's units that are not suppressed (mid-rank). Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_shrub_500m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:fuel",
+        "description": "Percentile (0\u2013100) of fuel_share_shrub_500m_mean across this layer's units that are not suppressed (mid-rank). Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_shrub_1000m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:fuel",
+        "description": "Percentile (0\u2013100) of fuel_share_shrub_1000m_mean across this layer's units that are not suppressed (mid-rank). Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_burnable_upwind_1000m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:fuel",
+        "description": "Percentile (0\u2013100) of fuel_share_burnable_upwind_1000m_mean across this layer's units that are not suppressed (mid-rank). Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "fuel_share_shrub_upwind_1000m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:fuel",
+        "description": "Percentile (0\u2013100) of fuel_share_shrub_upwind_1000m_mean across this layer's units that are not suppressed (mid-rank). Layer 'LANDFIRE 2025 FBFM40 (LA County)', profile Fuel model (FBFM40)."
+      },
+      {
+        "name": "canopy_mean_30m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:canopy",
+        "description": "Percentile (0\u2013100) of canopy_mean_30m_mean across this layer's units that are not suppressed (mid-rank). Layer 'NLCD Tree Canopy Cover 2025 (Los Angeles County clip)', profile Tree canopy cover (%)."
+      },
+      {
+        "name": "canopy_mean_100m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:canopy",
+        "description": "Percentile (0\u2013100) of canopy_mean_100m_mean across this layer's units that are not suppressed (mid-rank). Layer 'NLCD Tree Canopy Cover 2025 (Los Angeles County clip)', profile Tree canopy cover (%)."
+      },
+      {
+        "name": "wui_housing_density_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:wui",
+        "description": "Percentile (0\u2013100) of wui_housing_density_mean across this layer's units that are not suppressed (mid-rank). Layer 'SILVIS Wildland-Urban Interface', profile WUI classes (polygons)."
+      },
+      {
+        "name": "roads_dist_m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:roads",
+        "description": "Percentile (0\u2013100) of roads_dist_m_mean across this layer's units that are not suppressed (mid-rank). Layer 'TIGER/Line Roads (Los Angeles County) clipped to ad1993c9', profile Roads."
+      },
+      {
+        "name": "elev_m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:elev",
+        "description": "Percentile (0\u2013100) of elev_m_mean across this layer's units that are not suppressed (mid-rank). Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "elev_slope_mean_100m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:elev",
+        "description": "Percentile (0\u2013100) of elev_slope_mean_100m_mean across this layer's units that are not suppressed (mid-rank). Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "elev_slope_max_100m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:elev",
+        "description": "Percentile (0\u2013100) of elev_slope_max_100m_mean across this layer's units that are not suppressed (mid-rank). Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "elev_tpi_300m_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:elev",
+        "description": "Percentile (0\u2013100) of elev_tpi_300m_mean across this layer's units that are not suppressed (mid-rank). Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "elev_aspect_sw_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "layer:elev",
+        "description": "Percentile (0\u2013100) of elev_aspect_sw_mean across this layer's units that are not suppressed (mid-rank). Layer 'USGS 3DEP 1/3 Arc-Second Digital Elevation Model (Los Angeles County clip)', profile Elevation (DEM)."
+      },
+      {
+        "name": "conditions_present_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "conditions",
+        "description": "Percentile (0\u2013100) of conditions_present_mean across this layer's units that are not suppressed (mid-rank)."
+      },
+      {
+        "name": "conditions_assessed_mean_pctile",
+        "type": "number",
+        "units": "percentile",
+        "group": "conditions",
+        "description": "Percentile (0\u2013100) of conditions_assessed_mean across this layer's units that are not suppressed (mid-rank)."
+      }
+    ],
+    "run_report": [
+      {
+        "name": "report_json",
+        "type": "string",
+        "units": null,
+        "group": "report",
+        "description": "The full run report (report.json) as JSON text."
+      }
+    ]
+  },
+  "style_hints": [
+    {
+      "layer": "parcel_profile",
+      "type": "graduated",
+      "field": "bldg_main_m2",
+      "classes": 5,
+      "ramp": "YlOrRd"
+    },
+    {
+      "layer": "cluster_summary",
+      "type": "graduated",
+      "field": "year_built_mean",
+      "classes": 5,
+      "ramp": "YlOrRd"
+    }
+  ],
+  "timings_s": {
+    "validate": 4.719,
+    "prepare": 25.313,
+    "attributes": 323.64,
+    "attributes_buildings": 17.828,
+    "attributes_lc": 0.735,
+    "attributes_station": 0.078,
+    "attributes_fire": 0.172,
+    "attributes_fire_districts": 0.25,
+    "attributes_treat": 289.64,
+    "attributes_fuel": 0.657,
+    "attributes_lra": 0.281,
+    "attributes_canopy": 0.875,
+    "attributes_wui": 0.281,
+    "attributes_sra": 0.0,
+    "attributes_roads": 8.969,
+    "attributes_elev": 3.859,
+    "percentiles": 0.625,
+    "aggregate": 6.812,
+    "step_assign_centroid": 0.445,
+    "step_assign_overlap_intersection": 4.724,
+    "step_assign_overlap_query": 0.332,
+    "step_assign_parcel_index": 0.024,
+    "step_assign_reasons_small_footprints": 0.003,
+    "step_assign_shared_intersection": 4.488,
+    "step_assign_shared_query": 0.317,
+    "step_assign_total": 10.667,
+    "step_bldg_cluster_edge_distance": 0.952,
+    "step_bldg_cluster_table": 7.409,
+    "step_bldg_counts": 0.35,
+    "step_bldg_dissolve_pairs": 0.387,
+    "step_bldg_dissolve_unions": 0.04,
+    "step_bldg_footprint_in_disks": 5.377,
+    "step_bldg_nearest": 0.075,
+    "step_bldg_nearest_edge": 3.602,
+    "step_cluster_outline_buffers": 1.829,
+    "step_cluster_outline_unions": 5.495,
+    "step_clusters_components": 0.008,
+    "step_clusters_diagnostics": 0.026,
+    "step_clusters_labels": 0.105,
+    "step_clusters_pairs": 1.902,
+    "step_clusters_road_crossing": 1.71,
+    "step_clusters_shortest_lines": 0.39,
+    "step_count_masked_pixels": 6.971,
+    "step_fire_count_since": 0.026,
+    "step_fire_yrs_since": 0.135,
+    "step_layer_dated_polygons": 289.815,
+    "step_layer_elevation": 3.819,
+    "step_layer_fuel_model_fbfm40": 0.65,
+    "step_layer_hazard_classes": 0.299,
+    "step_layer_land_cover_nlcd": 0.74,
+    "step_layer_points": 0.083,
+    "step_layer_polygon_fields": 0.249,
+    "step_layer_roads": 8.965,
+    "step_layer_tree_canopy": 0.869,
+    "step_layer_wui_classes": 0.272,
+    "step_read_buildings": 0.583,
+    "step_read_layer_fire": 0.022,
+    "step_read_layer_fire_districts": 0.019,
+    "step_read_layer_lra": 0.028,
+    "step_read_layer_roads": 0.064,
+    "step_read_layer_sra": 0.018,
+    "step_read_layer_station": 0.023,
+    "step_read_layer_treat": 0.894,
+    "step_read_layer_wui": 0.07,
+    "step_read_parcels": 0.962,
+    "step_roads_distance": 3.061,
+    "step_roads_nearest_name": 5.902,
+    "step_structure_footprints": 0.146,
+    "step_treat_count_since": 4.61,
+    "step_treat_yrs_since": 285.034
+  }
+}
